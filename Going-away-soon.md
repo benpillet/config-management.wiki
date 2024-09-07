@@ -1,0 +1,3 @@
+"It's going away soon so we don't have to do xyz...."
+
+Things take longer than you'd expect.  "going away soon" means very different things to different people and usually ignores things that are important somehow.  For example, I remember hearing "that server is going away soon" for 2 years at one job.  All along, the server was missing password updates, security updates, monitoring updates.  People say "going away soon" when they want to avoid doing something, but the consequences and tech debt adds up much more quickly than expected.
