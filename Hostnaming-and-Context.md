@@ -13,15 +13,15 @@ Location:
 * AWS (placement group, az, vpc, region, account)
 Phase: dev/wip, ci, integration, qa, test, preprod, staging, prod
 
-ci-ln-sensu-agent-01
+ci-usw2-sensu-agent-01
 
-mesos-slave1-qa-uswest2.qasql.opentable.com
+k8s-node-qa-uswest2-01.internal.organization.com
 
-Role: 'mesos-slave'
-Placement: (qa, uswest2, qasql)
+Role: 'k8s-node'
+Placement: (qa, uswest2, internal)
 Enumeration: ‘1'
 
-pp-sf-sensu-probe-01.qasql.opentable.com
+pp-la-sensu-probe-01.internal.organization.com
 Role: ‘sensu-prod'
-Placement: (pp, sf, qasql)
+Placement: (pp, la, internal)
 Enumeration: ’01'
